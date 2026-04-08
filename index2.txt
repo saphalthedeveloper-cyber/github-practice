@@ -1,7 +1,7 @@
 yoyoyoo
 
 git commit-m"add file2.txt"
-"feat :create about page"
-"fix:addresses some isses"
-"refactor:chnage code strutur"
+"feat :create about page"--
+"fix:addresses some isses"--
+"refactor:chnage code strutur"--
 
